@@ -8,7 +8,7 @@ import Link from '@docusaurus/Link';
 import DualLayout from '@site/src/components/DualLayout';
 
 <DualLayout
-  imageSrc="/img/Ciclo/PanelCiclo.webp"
+  imageSrc="/img/Cobranza/Cajas.webp"
   altText="Administración de Cajas"
   stickyImage={true}
 >
