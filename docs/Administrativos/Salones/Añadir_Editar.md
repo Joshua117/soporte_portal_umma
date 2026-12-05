@@ -105,8 +105,14 @@ El Panel de Salones permite consultar el catálogo de espacios disponibles para 
 ### Crear un Salón
 Para registrar un nuevo salón, defina la modalidad (presencial o virtual), asigne un nombre identificativo y establezca la capacidad máxima de alumnos. Durante el proceso de creación, podrá configurar el mobiliario y el equipamiento tecnológico del espacio, incluyendo elementos como televisores y proyectores, asegurando que cada salón cuente con los recursos necesarios para su operación.
 
-###
-Podremos ver tambien como esta designado el mobiliario indicado de cada salon mediante una vista simulativa para poder ver el acomodamiento adecuado y ver mas facilmente que clase de mobilirio hay
+### Ver acomodo del salón
+Podrá ver cómo está acomodado el mobiliario dentro del salón mediante una vista simulativa interactiva, con sus sillas, mesas o pupitres marcados en el espacio para verificar el acomodamiento adecuado e identificar fácilmente qué clase de mobiliario hay en cada posición:
+
+- **Dimensiones Configurables de la Cuadrícula:** Permite ajustar la retícula del salón (filas por columnas, por ejemplo **6 x 12**) y tomar como referencia visual la orientación frontal de pantallas o pizarrones.
+- **Marcado y Trazabilidad del Mobiliario:** Cada pieza colocada se muestra marcada con su ícono correspondiente (como sillas o mesa docente), su código de inventario institucional (**UMMA-CAMP-...**) y un botón rápido (**`×`**) para retirarla o reubicarla.
+- **Vista Simulativa y Control de Unidades:** Permite comprobar la distribución general frente al inventario asignado al salón, consultando en la barra inferior los tipos de mobiliario vinculados y el contador de unidades disponibles por ubicar (como **Mesa Docente Azul** o **Silla Azul Paleta Gris**).
+
+> **Propósito del Apartado:** Facilitar la visualización simulativa del acomodo en cada aula, validar la distribución de sillas, mesas y pupitres y mantener el control claro del mobiliario asignado.
 
   </div>
 
