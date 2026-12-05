@@ -21,7 +21,7 @@ Gestiona las categorías deportivas y el registro de asistencia de los participa
     </p>
   </a>
 
-  <a href="./Registrar_Asistencia" className="umma-card">
+  <a href="./Historial_Asistencias" className="umma-card">
     <div className="umma-icon-box">
       <Icono nombre="how_to_reg" size={80} />
     </div>
